@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream01.my105.ch/my105todaysbestmusic.mp3"
+  },
+  "imageUrl": "",
+  "name": "Radio 105 CH",
+  "streamType": "liveRadio"
+}

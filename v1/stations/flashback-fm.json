@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream.streambase.ch/ffm/mp3-192/direct/"
+  },
+  "imageUrl": "",
+  "name": "FLASHBACK FM",
+  "streamType": "liveRadio"
+}

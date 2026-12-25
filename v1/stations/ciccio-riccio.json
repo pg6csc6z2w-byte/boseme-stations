@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio"
+  },
+  "imageUrl": "",
+  "name": "Radio Ciccio Riccio",
+  "streamType": "liveRadio"
+}

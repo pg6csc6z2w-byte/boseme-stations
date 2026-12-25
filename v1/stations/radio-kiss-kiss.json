@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://kisskiss.fluidstream.eu/KKItalia.mp3"
+  },
+  "imageUrl": "",
+  "name": "Radio Kiss Kiss",
+  "streamType": "liveRadio"
+}

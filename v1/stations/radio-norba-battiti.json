@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://icy.unitedradio.it/RN03.aac"
+  },
+  "imageUrl": "",
+  "name": "Radio Norba Battiti",
+  "streamType": "liveRadio"
+}

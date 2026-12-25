@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream6.xdevel.com/audio0s975885-1010/stream/icecast.audio"
+  },
+  "imageUrl": "",
+  "name": "Radio Norba",
+  "streamType": "liveRadio"
+}

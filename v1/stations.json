@@ -1,0 +1,94 @@
+{
+  "stations": [
+    {
+      "id": "radio-24",
+      "name": "Radio 24",
+      "httpConfirmed": true
+    },
+    {
+      "id": "srf-3",
+      "name": "SRF 3",
+      "httpConfirmed": false
+    },
+    {
+      "id": "energy-zurich",
+      "name": "Energy Zürich",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-1",
+      "name": "Radio 1",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-105-ch",
+      "name": "Radio 105 CH",
+      "httpConfirmed": true
+    },
+    {
+      "id": "virgin-radio-ch",
+      "name": "Virgin Radio Switzerland",
+      "httpConfirmed": true
+    },
+    {
+      "id": "flashback-fm",
+      "name": "FLASHBACK FM",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-105-italia",
+      "name": "Radio 105 Italia",
+      "httpConfirmed": true
+    },
+    {
+      "id": "virgin-italia",
+      "name": "Virgin Radio Italia",
+      "httpConfirmed": true
+    },
+    {
+      "id": "virgin-rock-hits-italia",
+      "name": "Virgin Radio Rock Hits Italia",
+      "httpConfirmed": true
+    },
+    {
+      "id": "virgin-classic-rock",
+      "name": "Virgin Radio Classic Rock Italia",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-monte-carlo",
+      "name": "Radio Monte Carlo",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-norba-battiti",
+      "name": "Radio Norba Battiti",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-norba",
+      "name": "Radio Norba",
+      "httpConfirmed": true
+    },
+    {
+      "id": "ciccio-riccio",
+      "name": "Radio Ciccio Riccio",
+      "httpConfirmed": true
+    },
+    {
+      "id": "radio-kiss-kiss",
+      "name": "Radio Kiss Kiss",
+      "httpConfirmed": true
+    },
+    {
+      "id": "kiss-kiss-napoli",
+      "name": "Radio Kiss Kiss Napoli",
+      "httpConfirmed": true
+    },
+    {
+      "id": "capital-fm",
+      "name": "Capital FM",
+      "httpConfirmed": true
+    }
+  ]
+}

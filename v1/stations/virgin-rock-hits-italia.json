@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://icy.unitedradio.it/VirginRockHits.mp3"
+  },
+  "imageUrl": "",
+  "name": "Virgin Radio Rock Hits Italia",
+  "streamType": "liveRadio"
+}

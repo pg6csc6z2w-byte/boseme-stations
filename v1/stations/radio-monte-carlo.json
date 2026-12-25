@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://edge.radiomontecarlo.net/rmcweb005"
+  },
+  "imageUrl": "",
+  "name": "Radio Monte Carlo",
+  "streamType": "liveRadio"
+}

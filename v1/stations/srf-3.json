@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://stream.srf.ch/m/drs3/mp3_128"
+  },
+  "imageUrl": "",
+  "name": "SRF 3",
+  "streamType": "liveRadio"
+}

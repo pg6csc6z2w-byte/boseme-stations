@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://icecast.unitedradio.it/Virgin.mp3"
+  },
+  "imageUrl": "",
+  "name": "Virgin Radio Italia",
+  "streamType": "liveRadio"
+}

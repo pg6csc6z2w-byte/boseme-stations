@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://kisskiss.fluidstream.eu/KKNapoli.mp3"
+  },
+  "imageUrl": "",
+  "name": "Radio Kiss Kiss Napoli",
+  "streamType": "liveRadio"
+}

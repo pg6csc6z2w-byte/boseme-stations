@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://icecast.unitedradio.it/Radio105.mp3"
+  },
+  "imageUrl": "",
+  "name": "Radio 105 Italia",
+  "streamType": "liveRadio"
+}

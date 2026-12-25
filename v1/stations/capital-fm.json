@@ -1,0 +1,10 @@
+{
+  "audio": {
+    "isRealtime": true,
+    "hasPlaylist": false,
+    "streamUrl": "http://media-ssl.musicradio.com/Capital"
+  },
+  "imageUrl": "",
+  "name": "Capital FM",
+  "streamType": "liveRadio"
+}
